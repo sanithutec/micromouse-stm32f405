@@ -1,0 +1,25 @@
+# STM32CubeIDE / Eclipse workspace-local metadata
+.metadata/
+.settings/language.settings.xml
+
+# Build output
+Debug/
+Release/
+build/
+cmake-build-*/
+*.o
+*.obj
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.su
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
